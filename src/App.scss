@@ -1,0 +1,54 @@
+@use "@skyscanner/backpack-web/bpk-mixins" as *;
+
+@mixin container {
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+.App {
+  text-align: center;
+
+  &__header {
+    padding: 3rem;
+    background-color: #0770e3;
+    background-image: linear-gradient(90deg, #0770e3, #00a3ee);
+    color: #ffffff;
+
+    @include bpk-box-shadow-sm;
+
+    @include bpk-breakpoint-mobile {
+      padding: 2rem;
+    }
+  }
+
+  &__header-inner {
+    @include container;
+  }
+
+  &__main {
+    padding: 2.5rem;
+
+    @include container;
+
+    @include bpk-breakpoint-mobile {
+      padding: 1rem;
+    }
+  }
+
+  &__heading {
+    margin-bottom: 0.5rem;
+  }
+
+  &__text {
+    margin-bottom: 0.5rem;
+  }
+
+  &__calendar {
+    max-width: 24rem;
+    margin: 1.5rem auto;
+    padding: 0.75rem;
+    border: 1px solid #d9e4f7;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+  }
+}
