@@ -1,9 +1,3 @@
-> _This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app) +
-> [backpack-react-scripts](https://github.com/Skyscanner/backpack-react-scripts/tree/master/packages/react-scripts)._
-> It is very similar to one that you would create using [Create React App](https://github.com/facebook/create-react-app)
-> without [backpack-react-scripts](https://github.com/Skyscanner/backpack-react-scripts/tree/master/packages/react-scripts),
-> so please refer to [it's documentation](https://github.com/facebook/create-react-app/blob/master/packages/react-scripts/template/README.md)
-> for more usage information.
 
 # [_Put your project name here_]
 
@@ -200,3 +194,54 @@ If this is unsuitable, then you can always run `npm run eject` which copies all 
 **Note: this is a one-way operation - once you eject, you can’t go back!**
 
 Please don't do this if you don't have to - the curated feature set is there to promote standardisation across Skyscanner's front-end stack.
+
+# Skyscanner Flight Reschedule — Forage Frontend
+
+A small React app demonstrating a Flight Reschedule UI using Skyscanner's Backpack components. Built with Create React App + `backpack-react-scripts`.
+
+Features
+- Date selection calendar using `BpkCalendar`.
+- Uses Backpack UI tokens and styles (Sass + CSS Modules).
+
+Quick start
+
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Run the development server
+
+```bash
+npm start
+```
+
+Open http://localhost:3000 in your browser.
+
+Build for production
+
+```bash
+npm run build
+```
+
+Run tests
+
+```bash
+npm test
+```
+
+Important files
+- `src/App.js` — main app UI and calendar logic
+- `src/index.js` — app entry that mounts React
+- `src/App.scss` — component styles
+
+Notes
+- This project uses React 17 and Backpack components; ensure compatible versions when upgrading.
+- If you plan SSR, follow the guidance in the original CRA/backpack docs.
+
+License
+MIT
+
+Repository
+https://github.com/reshmakul/Skyscanner-frontend-forage
